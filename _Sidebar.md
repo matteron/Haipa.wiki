@@ -1,5 +1,5 @@
 * Features / Quirks
-  * [Inserting Plain Text (.txt)](https://github.com/matteron/Haipa/wiki/Inserting-Plain-Text-(.txt))
+  * [Inserting Plain Text](https://github.com/matteron/Haipa/wiki/Inserting-Plain-Text-(.txt))
   * [Template Logic](https://github.com/matteron/Haipa/wiki/Logical-Components)
   * [Shortcut Components](https://github.com/matteron/Haipa/wiki/Shortcut-Components)
   * [Parameter Types](https://github.com/matteron/Haipa/wiki/Attribute-Parameter-Types)
