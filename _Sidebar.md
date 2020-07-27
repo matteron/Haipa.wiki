@@ -6,3 +6,5 @@
 * Extending Haipa
   * [In JavaScript](https://github.com/matteron/Haipa/wiki/Extensions-(JS))
   * [In TypeScript](https://github.com/matteron/Haipa/wiki/Extensions-(TS))
+* General Information
+  * [Complete Rewrite](https://github.com/matteron/Haipa/wiki/Complete-Rewrite)
